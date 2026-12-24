@@ -11,7 +11,7 @@ Las ventas diarias del piloto Express (120 registros en 4 tiendas) presentan una
 | Verificación | Resultado |
 |---|---|
 | Registros totales | 120 |
-| Tiendas | 4 (Samborondón, Cumbayá, El Inca, El Batán) |
+| Tiendas | 4  |
 | Días por tienda | 30 |
 | Días laborables | 80 |
 | Días de fin de semana | 40 |
