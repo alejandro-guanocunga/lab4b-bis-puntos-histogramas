@@ -92,6 +92,8 @@
 - [ ] El código corre desde la raíz del repositorio y guarda los gráficos en `figuras/`.
 
 
+# 
+
 # Informe — Puntos e histogramas: el piloto Express (Práctica 4b-bis)
 
 **Para:** Gerencia de RetailAndina S.A. · **De:** Equipo de Business Intelligence · **Fecha:** 23/12/2026
@@ -139,7 +141,17 @@ Samborondón tiene la mediana más alta (1,858.0 USD), superando en 376.0 USD a 
 * **Puntos por tienda (`figuras/puntos_ventas_tienda.png`):** Ordenadas por mediana descendente, se observa un escalonamiento desde Samborondón (1,858.0 USD) hasta El Batán (1,482.0 USD). El 50% central de las observaciones se ubica entre 1,515.8 USD (primer cuartil) y 2,316.2 USD (tercer cuartil). Destacan dos valores extremos: un pico en Samborondón (3,781 USD) y una caída fuerte en El Batán (320 USD).
 * **Puntos por tipo de día (`figuras/puntos_ventas_tipo_dia.png`):** Al colorear por `tipo_dia`, los laborables se agrupan en la parte baja (mediana 1,573.5 USD) y los fines de semana en la parte alta (mediana 2,470.5 USD), con solapamiento entre aproximadamente 1,500 y 2,500 USD. El mínimo de 320 USD ocurrió en un fin de semana y el laborable más alto llegó a 2,534 USD.
 
+![Ventas diarias por tienda](figuras/puntos_ventas_tienda.png)
+
+![Ventas diarias por tienda y tipo de día](figuras/puntos_ventas_tipo_dia.png)
+
 ## 4. Histogramas y elección de intervalos
+
+![Histograma con 10 intervalos](figuras/hist_bins10.png)
+
+![Histograma con 20 intervalos](figuras/hist_bins20.png)
+
+![Histograma con 40 intervalos](figuras/hist_bins40.png)
 
 | Bins | Lectura | Problema |
 |---:|---|---|
@@ -152,6 +164,8 @@ Samborondón tiene la mediana más alta (1,858.0 USD), superando en 376.0 USD a 
 La media global (1,868.3 USD) se ubica por encima de la mediana (1,731.5 USD), con una brecha de 136.8 USD. Se separan porque la distribución no es simétrica y la cola derecha (con ventas de fin de semana que llegan hasta 3,781 USD) empuja a la media hacia arriba.
 
 ## 5. Histograma por tipo de día
+
+![Histograma de ventas por tipo de día](figuras/hist_por_tipo_dia.png)
 
 En el gráfico de dos paneles (`figuras/hist_por_tipo_dia.png`), los días laborables forman un grupo más compacto y unimodal centrado alrededor de 1,573.5 USD (entre 1,025 USD y 2,534 USD), mientras que los fines de semana se agrupan más arriba alrededor de 2,470.5 USD (con el extremo inferior aislado en 320 USD). La forma bimodal del histograma general no es una propiedad intrínseca de todos los días, sino el resultado de mezclar dos regímenes de demanda distintos (laborables vs. fin de semana).
 
@@ -180,4 +194,4 @@ Las ventas diarias del piloto Express se comportan como dos mercados distintos: 
 - [x] El histograma por tipo de día usa los mismos bins y escala en ambos paneles.
 - [x] Hay tres días atípicos con fecha y explicación plausible.
 - [x] Cada gráfico tiene 2–3 líneas de interpretación con cifras.
-- [ ] El código corre desde la raíz del repositorio y guarda los gráficos en `figuras/`. *(falta subir las figuras)*
+- [x] El código corre desde la raíz del repositorio y guarda los gráficos en `figuras/`.
